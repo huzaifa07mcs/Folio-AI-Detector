@@ -1,0 +1,612 @@
+{
+  "languages": {
+    "en": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 4.166265487670898,
+      "bias": -3.7268762588500977,
+      "fit": 6000,
+      "domains": {
+        "Webtext": 503,
+        "SEO": 478,
+        "News": 472,
+        "Novel": 520,
+        "Academic": 507,
+        "Wiki": 520
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.984,
+          "human_flagged": 6,
+          "ai_flagged": 422
+        },
+        "48": {
+          "pairs": 550,
+          "auc": 0.9902,
+          "human_flagged": 6,
+          "ai_flagged": 450
+        },
+        "64": {
+          "pairs": 550,
+          "auc": 0.9945,
+          "human_flagged": 4,
+          "ai_flagged": 463
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.9765,
+          "human_flagged": 9,
+          "ai_flagged": 410
+        },
+        "48": {
+          "pairs": 588,
+          "auc": 0.9858,
+          "human_flagged": 6,
+          "ai_flagged": 438
+        },
+        "64": {
+          "pairs": 542,
+          "auc": 0.9892,
+          "human_flagged": 4,
+          "ai_flagged": 409
+        }
+      },
+      "sha256": "4e3a2e69ecbe6674ddb88ac92556959ef582ee8d6273c91fb6ddfed9c4d305d0"
+    },
+    "ur": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 4.818600177764893,
+      "bias": 3.043384313583374,
+      "fit": 3930,
+      "domains": {
+        "SemEval": 1965
+      },
+      "validation": {
+        "32": {
+          "pairs": 348,
+          "auc": 0.9984,
+          "human_flagged": 0,
+          "ai_flagged": 324
+        },
+        "48": {
+          "pairs": 346,
+          "auc": 1.0,
+          "human_flagged": 0,
+          "ai_flagged": 335
+        },
+        "64": {
+          "pairs": 340,
+          "auc": 1.0,
+          "human_flagged": 0,
+          "ai_flagged": 338
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 580,
+          "auc": 0.9981,
+          "human_flagged": 0,
+          "ai_flagged": 537
+        },
+        "48": {
+          "pairs": 577,
+          "auc": 1.0,
+          "human_flagged": 0,
+          "ai_flagged": 563
+        },
+        "64": {
+          "pairs": 571,
+          "auc": 1.0,
+          "human_flagged": 0,
+          "ai_flagged": 570
+        }
+      },
+      "sha256": "328df5cd27535c51d86aa025c04556215f03cf90db6db17123d08192de153ee8"
+    },
+    "ar": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 4.424066543579102,
+      "bias": -5.048394680023193,
+      "fit": 6000,
+      "domains": {
+        "Wiki": 532,
+        "Novel": 491,
+        "Academic": 548,
+        "Webtext": 512,
+        "SEO": 400,
+        "News": 517
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.9879,
+          "human_flagged": 5,
+          "ai_flagged": 401
+        },
+        "48": {
+          "pairs": 549,
+          "auc": 0.9942,
+          "human_flagged": 6,
+          "ai_flagged": 471
+        },
+        "64": {
+          "pairs": 548,
+          "auc": 0.9959,
+          "human_flagged": 5,
+          "ai_flagged": 498
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.9719,
+          "human_flagged": 7,
+          "ai_flagged": 427
+        },
+        "48": {
+          "pairs": 567,
+          "auc": 0.9893,
+          "human_flagged": 6,
+          "ai_flagged": 455
+        },
+        "64": {
+          "pairs": 316,
+          "auc": 0.9944,
+          "human_flagged": 3,
+          "ai_flagged": 264
+        }
+      },
+      "sha256": "64507a2d5361aff741ef3de4de75edb31a1d13b3b2d7fc3a85564b4c24b52968"
+    },
+    "zh": {
+      "minimum": 64,
+      "width": 128,
+      "scale": 5.896397113800049,
+      "bias": -2.086972951889038,
+      "fit": 6000,
+      "domains": {
+        "Wiki": 522,
+        "SEO": 497,
+        "News": 430,
+        "Novel": 537,
+        "Webtext": 501,
+        "Academic": 513
+      },
+      "validation": {
+        "64": {
+          "pairs": 550,
+          "auc": 0.9792,
+          "human_flagged": 4,
+          "ai_flagged": 344
+        },
+        "96": {
+          "pairs": 550,
+          "auc": 0.9874,
+          "human_flagged": 6,
+          "ai_flagged": 423
+        },
+        "128": {
+          "pairs": 550,
+          "auc": 0.9927,
+          "human_flagged": 3,
+          "ai_flagged": 458
+        }
+      },
+      "tests": {
+        "64": {
+          "pairs": 600,
+          "auc": 0.9736,
+          "human_flagged": 6,
+          "ai_flagged": 346
+        },
+        "96": {
+          "pairs": 584,
+          "auc": 0.9796,
+          "human_flagged": 5,
+          "ai_flagged": 398
+        },
+        "128": {
+          "pairs": 507,
+          "auc": 0.9788,
+          "human_flagged": 5,
+          "ai_flagged": 356
+        }
+      },
+      "sha256": "8c44555a324e7b5008e93d25276d09e723638826d73a5ea663cc16e5bef2b2bb"
+    },
+    "bg": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 3.855424642562866,
+      "bias": 3.5482230186462402,
+      "fit": 6000,
+      "domains": {
+        "SemEval": 3000
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.9249,
+          "human_flagged": 15,
+          "ai_flagged": 305
+        },
+        "48": {
+          "pairs": 550,
+          "auc": 0.9529,
+          "human_flagged": 8,
+          "ai_flagged": 316
+        },
+        "64": {
+          "pairs": 550,
+          "auc": 0.964,
+          "human_flagged": 5,
+          "ai_flagged": 302
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.9253,
+          "human_flagged": 28,
+          "ai_flagged": 365
+        },
+        "48": {
+          "pairs": 600,
+          "auc": 0.9543,
+          "human_flagged": 10,
+          "ai_flagged": 342
+        },
+        "64": {
+          "pairs": 600,
+          "auc": 0.9673,
+          "human_flagged": 7,
+          "ai_flagged": 342
+        }
+      },
+      "sha256": "3a93e82bb2d11d870046a09ecc6904f077530e6b65459b476ac3f4ac21899394"
+    },
+    "id": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 3.8420979976654053,
+      "bias": -9.36567497253418,
+      "fit": 4006,
+      "domains": {
+        "SemEval": 2003
+      },
+      "validation": {
+        "32": {
+          "pairs": 343,
+          "auc": 0.9922,
+          "human_flagged": 13,
+          "ai_flagged": 318
+        },
+        "48": {
+          "pairs": 340,
+          "auc": 0.9922,
+          "human_flagged": 6,
+          "ai_flagged": 290
+        },
+        "64": {
+          "pairs": 340,
+          "auc": 0.994,
+          "human_flagged": 3,
+          "ai_flagged": 262
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 590,
+          "auc": 0.992,
+          "human_flagged": 20,
+          "ai_flagged": 551
+        },
+        "48": {
+          "pairs": 589,
+          "auc": 0.9947,
+          "human_flagged": 5,
+          "ai_flagged": 493
+        },
+        "64": {
+          "pairs": 588,
+          "auc": 0.996,
+          "human_flagged": 4,
+          "ai_flagged": 449
+        }
+      },
+      "sha256": "c8ffa7906e3281d7bb84930c43906c589957e9dffcddd2d81440f8fdcf3270f4"
+    },
+    "fr": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 4.716047286987305,
+      "bias": -4.120016098022461,
+      "fit": 6000,
+      "domains": {
+        "Novel": 529,
+        "News": 517,
+        "Academic": 487,
+        "Wiki": 486,
+        "SEO": 505,
+        "Webtext": 476
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.9757,
+          "human_flagged": 12,
+          "ai_flagged": 413
+        },
+        "48": {
+          "pairs": 550,
+          "auc": 0.9881,
+          "human_flagged": 2,
+          "ai_flagged": 443
+        },
+        "64": {
+          "pairs": 550,
+          "auc": 0.9928,
+          "human_flagged": 2,
+          "ai_flagged": 460
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.9683,
+          "human_flagged": 14,
+          "ai_flagged": 424
+        },
+        "48": {
+          "pairs": 583,
+          "auc": 0.9795,
+          "human_flagged": 8,
+          "ai_flagged": 429
+        },
+        "64": {
+          "pairs": 455,
+          "auc": 0.9837,
+          "human_flagged": 8,
+          "ai_flagged": 331
+        }
+      },
+      "sha256": "5706536760bb6fba7190c358a40320098ee720542886bcc2e1bf69157790366b"
+    },
+    "de": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 4.456050872802734,
+      "bias": -4.835485458374023,
+      "fit": 6000,
+      "domains": {
+        "Academic": 515,
+        "Webtext": 506,
+        "SEO": 473,
+        "News": 496,
+        "Novel": 483,
+        "Wiki": 527
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.9752,
+          "human_flagged": 9,
+          "ai_flagged": 379
+        },
+        "48": {
+          "pairs": 550,
+          "auc": 0.9871,
+          "human_flagged": 10,
+          "ai_flagged": 433
+        },
+        "64": {
+          "pairs": 550,
+          "auc": 0.9891,
+          "human_flagged": 5,
+          "ai_flagged": 444
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.9712,
+          "human_flagged": 4,
+          "ai_flagged": 413
+        },
+        "48": {
+          "pairs": 574,
+          "auc": 0.982,
+          "human_flagged": 3,
+          "ai_flagged": 426
+        },
+        "64": {
+          "pairs": 408,
+          "auc": 0.9855,
+          "human_flagged": 2,
+          "ai_flagged": 317
+        }
+      },
+      "sha256": "54d52c5598d8489794f54c56185322ed19b25c098286d4fc67dbd2e4d3dfe027"
+    },
+    "ru": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 3.9209582805633545,
+      "bias": -5.449090480804443,
+      "fit": 6000,
+      "domains": {
+        "Wiki": 527,
+        "News": 493,
+        "Webtext": 467,
+        "Novel": 514,
+        "Academic": 524,
+        "SEO": 475
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.9679,
+          "human_flagged": 2,
+          "ai_flagged": 365
+        },
+        "48": {
+          "pairs": 550,
+          "auc": 0.9773,
+          "human_flagged": 3,
+          "ai_flagged": 411
+        },
+        "64": {
+          "pairs": 550,
+          "auc": 0.9832,
+          "human_flagged": 4,
+          "ai_flagged": 437
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.9521,
+          "human_flagged": 6,
+          "ai_flagged": 335
+        },
+        "48": {
+          "pairs": 573,
+          "auc": 0.9701,
+          "human_flagged": 4,
+          "ai_flagged": 382
+        },
+        "64": {
+          "pairs": 249,
+          "auc": 0.9722,
+          "human_flagged": 1,
+          "ai_flagged": 172
+        }
+      },
+      "sha256": "96baf125b2b06adb0b8fc20dfc74cf16ef516ace2f234ffc479f7aeade01c700"
+    },
+    "pt": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 4.1502556800842285,
+      "bias": -3.526376962661743,
+      "fit": 6000,
+      "domains": {
+        "SEO": 510,
+        "Academic": 473,
+        "News": 537,
+        "Webtext": 503,
+        "Wiki": 493,
+        "Novel": 484
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.9563,
+          "human_flagged": 12,
+          "ai_flagged": 371
+        },
+        "48": {
+          "pairs": 550,
+          "auc": 0.9734,
+          "human_flagged": 7,
+          "ai_flagged": 386
+        },
+        "64": {
+          "pairs": 550,
+          "auc": 0.9772,
+          "human_flagged": 5,
+          "ai_flagged": 399
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.947,
+          "human_flagged": 14,
+          "ai_flagged": 386
+        },
+        "48": {
+          "pairs": 578,
+          "auc": 0.9609,
+          "human_flagged": 10,
+          "ai_flagged": 377
+        },
+        "64": {
+          "pairs": 519,
+          "auc": 0.9668,
+          "human_flagged": 5,
+          "ai_flagged": 347
+        }
+      },
+      "sha256": "d91b42f16ebfe8c6a7042153f127e1f71d58ae6c9bed64f4a04860e29661f185"
+    },
+    "es": {
+      "minimum": 32,
+      "width": 64,
+      "scale": 4.213085174560547,
+      "bias": -3.4001150131225586,
+      "fit": 6000,
+      "domains": {
+        "Academic": 472,
+        "SEO": 498,
+        "Novel": 481,
+        "News": 513,
+        "Wiki": 520,
+        "Webtext": 516
+      },
+      "validation": {
+        "32": {
+          "pairs": 550,
+          "auc": 0.972,
+          "human_flagged": 12,
+          "ai_flagged": 397
+        },
+        "48": {
+          "pairs": 550,
+          "auc": 0.9837,
+          "human_flagged": 7,
+          "ai_flagged": 409
+        },
+        "64": {
+          "pairs": 550,
+          "auc": 0.9895,
+          "human_flagged": 2,
+          "ai_flagged": 425
+        }
+      },
+      "tests": {
+        "32": {
+          "pairs": 600,
+          "auc": 0.972,
+          "human_flagged": 6,
+          "ai_flagged": 418
+        },
+        "48": {
+          "pairs": 596,
+          "auc": 0.9797,
+          "human_flagged": 8,
+          "ai_flagged": 433
+        },
+        "64": {
+          "pairs": 562,
+          "auc": 0.9847,
+          "human_flagged": 4,
+          "ai_flagged": 414
+        }
+      },
+      "sha256": "0cf93240ae2c153fe1fa21f4ee936738784c94ba84a484935ce632231b23c1f3"
+    }
+  },
+  "de_document": {
+    "fit": 750,
+    "calibration": 250,
+    "sha256": "fbf0e6b8fade775784065e782099c22f674fe173f43c5e23d58ebb8e7c8fac62",
+    "scale": 3.8748819828033447,
+    "bias": -4.192720890045166
+  }
+}

@@ -1,0 +1,11 @@
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+pypdf==7.4.2
+defusedxml==0.7.1
+langid==1.1.6

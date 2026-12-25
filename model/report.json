@@ -1,0 +1,68 @@
+{
+  "training": 43200,
+  "threshold": 0.9,
+  "validation": 7200,
+  "test": {
+    "amazon": {
+      "pairs": 400,
+      "detected": 382,
+      "false_flags": 0
+    },
+    "arxiv": {
+      "pairs": 400,
+      "detected": 391,
+      "false_flags": 1
+    },
+    "ccnews": {
+      "pairs": 400,
+      "detected": 400,
+      "false_flags": 0
+    },
+    "gutenberg": {
+      "pairs": 400,
+      "detected": 399,
+      "false_flags": 0
+    },
+    "hn": {
+      "pairs": 400,
+      "detected": 336,
+      "false_flags": 0
+    },
+    "linkedin": {
+      "pairs": 400,
+      "detected": 386,
+      "false_flags": 2
+    },
+    "medium": {
+      "pairs": 400,
+      "detected": 399,
+      "false_flags": 0
+    },
+    "reddit": {
+      "pairs": 400,
+      "detected": 350,
+      "false_flags": 1
+    },
+    "se": {
+      "pairs": 400,
+      "detected": 315,
+      "false_flags": 2
+    },
+    "twitter": {
+      "pairs": 400,
+      "detected": 241,
+      "false_flags": 6
+    },
+    "writingprompts": {
+      "pairs": 400,
+      "detected": 334,
+      "false_flags": 0
+    },
+    "xsum": {
+      "pairs": 400,
+      "detected": 379,
+      "false_flags": 0
+    }
+  },
+  "sha256": "2e2e7d0699212c0a12d6cfc6f5ecded5b7d6dc2612413f99efbea6f5b7078649"
+}

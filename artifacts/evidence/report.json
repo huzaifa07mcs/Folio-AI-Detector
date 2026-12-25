@@ -1,0 +1,359 @@
+{
+  "human": 9313,
+  "ai": [
+    16,
+    1451,
+    1434
+  ],
+  "validation": 9827,
+  "bias": [
+    -1.1058731837997193,
+    -1.2389669676357973,
+    -1.5117007986299538
+  ],
+  "sha256": "828016b62e1e1d89f16bce3df8cd08440cfe59827acb0589342ce442d839e00a",
+  "upper": [
+    -0.6244206591377015,
+    0.48194048208649276,
+    0.6061661943204857
+  ],
+  "tails": [
+    [
+      -0.9172424181232212,
+      -0.44958317714278595,
+      -0.3114694539300942
+    ],
+    [
+      -0.761098087025618,
+      -0.0434845471913007,
+      0.143193940997886
+    ],
+    [
+      -0.7465525210628176,
+      0.08228585464425575,
+      0.23246116447526988
+    ],
+    [
+      -0.7220517844924053,
+      0.2851081531948657,
+      0.5306682048090445
+    ]
+  ],
+  "evaluation": {
+    "Research ML": {
+      "human": 240,
+      "ai": 240,
+      "detected": 236,
+      "false_flags": 0,
+      "previous_ai": 236,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "English benchmark": {
+      "human": 5334,
+      "ai": 5334,
+      "detected": 4981,
+      "false_flags": 36,
+      "previous_ai": 4981,
+      "previous_human": 36,
+      "changed": 1
+    },
+    "Research biomedical": {
+      "human": 240,
+      "ai": 240,
+      "detected": 239,
+      "false_flags": 0,
+      "previous_ai": 239,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "Creative writing": {
+      "human": 200,
+      "ai": 200,
+      "detected": 194,
+      "false_flags": 1,
+      "previous_ai": 194,
+      "previous_human": 1,
+      "changed": 0
+    },
+    "Research FPGA": {
+      "human": 64,
+      "ai": 64,
+      "detected": 63,
+      "false_flags": 0,
+      "previous_ai": 63,
+      "previous_human": 0,
+      "changed": 1
+    },
+    "Research other": {
+      "human": 240,
+      "ai": 240,
+      "detected": 233,
+      "false_flags": 0,
+      "previous_ai": 233,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "news.ycombinator.com": {
+      "human": 200,
+      "ai": 200,
+      "detected": 182,
+      "false_flags": 0,
+      "previous_ai": 182,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "Arts reviews": {
+      "human": 200,
+      "ai": 200,
+      "detected": 184,
+      "false_flags": 3,
+      "previous_ai": 184,
+      "previous_human": 3,
+      "changed": 0
+    },
+    "Science": {
+      "human": 200,
+      "ai": 200,
+      "detected": 175,
+      "false_flags": 1,
+      "previous_ai": 175,
+      "previous_human": 1,
+      "changed": 0
+    },
+    "stackoverflow.com": {
+      "human": 200,
+      "ai": 200,
+      "detected": 169,
+      "false_flags": 5,
+      "previous_ai": 169,
+      "previous_human": 5,
+      "changed": 0
+    },
+    "linkedin.com": {
+      "human": 200,
+      "ai": 200,
+      "detected": 183,
+      "false_flags": 3,
+      "previous_ai": 183,
+      "previous_human": 3,
+      "changed": 0
+    },
+    "Computer science": {
+      "human": 200,
+      "ai": 200,
+      "detected": 195,
+      "false_flags": 0,
+      "previous_ai": 195,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "medium.com": {
+      "human": 200,
+      "ai": 200,
+      "detected": 197,
+      "false_flags": 3,
+      "previous_ai": 197,
+      "previous_human": 3,
+      "changed": 0
+    },
+    "bbc.co.uk": {
+      "human": 200,
+      "ai": 200,
+      "detected": 183,
+      "false_flags": 1,
+      "previous_ai": 183,
+      "previous_human": 1,
+      "changed": 0
+    },
+    "Other web": {
+      "human": 1779,
+      "ai": 1779,
+      "detected": 1741,
+      "false_flags": 8,
+      "previous_ai": 1741,
+      "previous_human": 8,
+      "changed": 0
+    },
+    "twitter.com": {
+      "human": 200,
+      "ai": 200,
+      "detected": 121,
+      "false_flags": 7,
+      "previous_ai": 121,
+      "previous_human": 7,
+      "changed": 0
+    },
+    "gutenberg.org": {
+      "human": 200,
+      "ai": 200,
+      "detected": 189,
+      "false_flags": 1,
+      "previous_ai": 189,
+      "previous_human": 1,
+      "changed": 0
+    },
+    "Games": {
+      "human": 200,
+      "ai": 200,
+      "detected": 185,
+      "false_flags": 1,
+      "previous_ai": 185,
+      "previous_human": 1,
+      "changed": 0
+    },
+    "Discussion": {
+      "human": 200,
+      "ai": 200,
+      "detected": 145,
+      "false_flags": 2,
+      "previous_ai": 145,
+      "previous_human": 2,
+      "changed": 0
+    },
+    "Research hardware": {
+      "human": 122,
+      "ai": 122,
+      "detected": 118,
+      "false_flags": 0,
+      "previous_ai": 118,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "towardsdatascience.com": {
+      "human": 49,
+      "ai": 49,
+      "detected": 49,
+      "false_flags": 0,
+      "previous_ai": 49,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "Ten domains": {
+      "human": 1127,
+      "ai": 1169,
+      "detected": 1135,
+      "false_flags": 14,
+      "previous_ai": 1135,
+      "previous_human": 14,
+      "changed": 0
+    },
+    "raid_abstracts": {
+      "human": 0,
+      "ai": 136,
+      "detected": 93,
+      "false_flags": 0,
+      "previous_ai": 67,
+      "previous_human": 0,
+      "changed": 82
+    },
+    "raid_books": {
+      "human": 0,
+      "ai": 149,
+      "detected": 83,
+      "false_flags": 0,
+      "previous_ai": 61,
+      "previous_human": 0,
+      "changed": 60
+    },
+    "EEG probes": {
+      "human": 0,
+      "ai": 6,
+      "detected": 4,
+      "false_flags": 0,
+      "previous_ai": 4,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "FPGA controls": {
+      "human": 300,
+      "ai": 0,
+      "detected": 0,
+      "false_flags": 0,
+      "previous_ai": 0,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "AI academic": {
+      "human": 0,
+      "ai": 29,
+      "detected": 17,
+      "false_flags": 0,
+      "previous_ai": 1,
+      "previous_human": 0,
+      "changed": 21
+    },
+    "AI encyclopedic": {
+      "human": 0,
+      "ai": 27,
+      "detected": 23,
+      "false_flags": 0,
+      "previous_ai": 23,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "pd-literature": {
+      "human": 306,
+      "ai": 0,
+      "detected": 0,
+      "false_flags": 0,
+      "previous_ai": 0,
+      "previous_human": 0,
+      "changed": 0
+    },
+    "human-pmc-esl": {
+      "human": 183,
+      "ai": 0,
+      "detected": 0,
+      "false_flags": 1,
+      "previous_ai": 0,
+      "previous_human": 1,
+      "changed": 0
+    },
+    "human-wikipedia-pre2022": {
+      "human": 155,
+      "ai": 0,
+      "detected": 0,
+      "false_flags": 5,
+      "previous_ai": 0,
+      "previous_human": 5,
+      "changed": 0
+    },
+    "prefix32": {
+      "human": 150,
+      "ai": 150,
+      "detected": 110,
+      "false_flags": 16,
+      "previous_ai": 110,
+      "previous_human": 16,
+      "changed": 0
+    },
+    "prefix64": {
+      "human": 150,
+      "ai": 150,
+      "detected": 122,
+      "false_flags": 5,
+      "previous_ai": 122,
+      "previous_human": 5,
+      "changed": 0
+    },
+    "prefix99": {
+      "human": 150,
+      "ai": 150,
+      "detected": 136,
+      "false_flags": 6,
+      "previous_ai": 136,
+      "previous_human": 6,
+      "changed": 0
+    },
+    "prefix100": {
+      "human": 150,
+      "ai": 150,
+      "detected": 137,
+      "false_flags": 6,
+      "previous_ai": 137,
+      "previous_human": 6,
+      "changed": 0
+    }
+  }
+}

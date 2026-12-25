@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Check English writing for AI patterns with Folio's local research model. Your writing stays on your device."
+    />
+    <title>AI Text Detector · Folio</title>
+    <link rel="icon" type="image/svg+xml" href="/folio-icon.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="/dm-sans.woff2" crossorigin />
+    <link rel="stylesheet" href="/folio.css" />
+    <script defer src="/folio.js"></script>
+  </head>
+  <body id="detector">
+    <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-scan" viewBox="0 0 24 24">
+        <path
+          d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3M2 12h20M8 8h8m-8 8h8"
+        />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path
+          d="M14 2.5H6A2 2 0 0 0 4 4.5v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-11zM14 3v6h6M8 13h8m-8 4h6"
+        />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path
+          d="M3 6h18M9 6V3h6v3m-9.5 0 .9 13a2 2 0 0 0 2 2h7.2a2 2 0 0 0 2-2l.9-13M10 10v7m4-7v7"
+        />
+      </symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24">
+        <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" />
+      </symbol>
+      <symbol id="i-collapse" viewBox="0 0 24 24">
+        <path d="M10 4v6H4m16 0h-6V4m0 16v-6h6M4 14h6v6" />
+      </symbol>
+      <symbol id="i-paste" viewBox="0 0 24 24">
+        <rect x="8" y="2" width="8" height="5" rx="1.5" />
+        <path
+          d="M8 4H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 12h8m-8 4h6"
+        />
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M12 15V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path d="M5 19v-6m7 6V5m7 14V9" stroke-width="3" />
+      </symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.3" />
+        <path d="M12 11v5m0-9v.25" stroke-width="2.2" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 2 4 5.5V11c0 5.5 4.7 9.4 8 11 3.3-1.6 8-5.5 8-11V5.5Z" />
+        <path d="m8.6 11.8 2.3 2.4 4.7-5" />
+      </symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+        <path d="M3 12h18" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" /></symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="head wide">
+        <a href="#detector" class="logo" aria-label="Folio home"
+          ><svg width="117" height="36" viewBox="0 0 156 48" aria-hidden="true">
+            <use href="/folio-logo.svg#brand" /></svg
+        ></a>
+        <nav aria-label="Main">
+          <a href="#detector">Detector</a><a href="#method">How it works</a
+          ><a href="#performance">Accuracy</a><a href="#faq">FAQ</a>
+        </nav>
+        <div class="tools">
+          <span id="health" role="status">Connecting</span>
+          <button
+            id="theme"
+            class="icon-btn"
+            aria-label="Toggle dark mode"
+            title="Toggle dark mode"
+            aria-pressed="false"
+          >
+            <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+            </svg>
+            <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="detector-view">
+        <div class="intro">
+          <h1>AI writing detector</h1>
+          <p>Paste a passage or upload a document to check for AI writing patterns.</p>
+        </div>
+        <div class="workspace wrap" id="workspace">
+          <section class="editor" aria-labelledby="editor-title">
+            <div class="toolbar">
+              <h2 id="editor-title">
+                <svg class="icon" aria-hidden="true"><use href="#i-file" /></svg>Your text
+              </h2>
+              <span class="language" title="Automatic language detection"
+                ><svg class="icon" aria-hidden="true"><use href="#i-globe" /></svg><span id="detected">English</span></span
+              >
+              <button id="clear" class="icon-btn" aria-label="Clear text" title="Clear text">
+                <svg class="icon" aria-hidden="true"><use href="#i-trash" /></svg>
+              </button>
+              <button
+                id="expand"
+                class="icon-btn"
+                aria-label="Expand workspace"
+                title="Expand workspace"
+                aria-pressed="false"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#i-expand" /></svg>
+              </button>
+            </div>
+            <div class="entry" id="entry">
+              <textarea dir="auto"
+                id="text"
+                maxlength="50000"
+                aria-label="Text to analyze"
+                aria-describedby="hint error"
+                placeholder="Type or paste your writing here…"
+                spellcheck="false"
+                autocomplete="off"
+              ></textarea>
+              <div id="actions">
+                <button class="secondary paste" id="paste">
+                  <svg class="icon" aria-hidden="true"><use href="#i-paste" /></svg>Paste text
+                </button>
+                <button class="secondary" id="upload" title="TXT, PDF or DOCX up to 2 MiB">
+                  <svg class="icon" aria-hidden="true"><use href="#i-upload" /></svg>Upload file
+                </button>
+                <button id="sample" class="text-link">
+                  Try sample text<svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+                </button>
+              </div>
+              <input type="file" id="file" hidden accept=".txt,.docx,.pdf" />
+              <div id="attached" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#i-file" /></svg>
+                <div><strong id="filename"></strong><small id="filesize"></small></div>
+                <button id="remove" class="icon-btn" aria-label="Remove file" title="Remove file">
+                  <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+                </button>
+              </div>
+              <div id="drop" hidden>Drop a TXT, PDF or DOCX file here</div>
+            </div>
+            <div id="hint"></div>
+            <div id="error" role="alert"></div>
+            <div class="bottom">
+              <div class="counts">
+                <span id="words">0 words</span><span id="chars">0 characters</span>
+              </div>
+              <button
+                class="primary"
+                id="analyze"
+                title="Check for AI (Ctrl + Enter)"
+                aria-keyshortcuts="Control+Enter Meta+Enter"
+                disabled
+              >
+                <svg class="icon" aria-hidden="true"><use href="#i-scan" /></svg
+                ><span>Check for AI</span>
+              </button>
+            </div>
+          </section>
+          <section class="result" id="result" aria-labelledby="results-title">
+            <div class="toolbar">
+              <h2 id="results-title">
+                <svg class="icon" aria-hidden="true"><use href="#i-chart" /></svg>Your result
+              </h2>
+              <button
+                class="icon-btn"
+                id="explain"
+                aria-label="How to read results"
+                title="How to read results"
+                aria-haspopup="dialog"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#i-info" /></svg>
+              </button>
+            </div>
+            <div id="empty">
+              <div class="idle-ring" aria-hidden="true"><svg class="icon"><use href="#i-scan"/></svg></div>
+              <h3 id="empty-title">Ready to analyze</h3>
+              <p id="empty-message">
+                Add your text and select <strong>Check for AI</strong> to see your results here.
+              </p>
+            </div>
+            <div id="answer" hidden tabindex="-1" aria-live="polite" aria-atomic="true"></div>
+          </section>
+        </div>
+        <div class="privacy wrap">
+          <svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg>
+          <span>Your text stays on this device. <a href="#privacy">Privacy details</a></span>
+        </div>
+      </section>
+      <article id="page" class="wrap" hidden></article>
+    </main>
+    <footer class="wrap">
+      <span>Folio <span id="version"></span></span>
+      <a href="#method">How it works</a><a href="#performance">Accuracy</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+    </footer>
+    <dialog id="help" aria-labelledby="help-title">
+      <form method="dialog"><button aria-label="Close" class="icon-btn"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+      <h2 id="help-title">Understanding your score</h2>
+      <p>Higher scores mean the wording resembles more of the AI examples Folio learned from. The percentage cannot tell you how many words came from AI.</p>
+      <p>Human writing can score high. AI writing can score low, especially in research papers. Never use the score alone to judge a writer.</p>
+      <a href="#performance" class="text-link">View evaluation results</a>
+    </dialog>
+  </body>
+</html>
