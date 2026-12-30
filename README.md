@@ -11,7 +11,7 @@
 [![Code license](https://img.shields.io/badge/code-MIT-087965)](LICENSE)
 [![Beta](https://img.shields.io/badge/release-0.1.0--beta-b45309)](https://github.com/huzaifa07mcs/Folio-AI-Detector/releases/tag/v0.1.0-beta)
 
-[Windows setup](#run-on-windows) · [Model card](docs/MODEL_CARD.md) · [Contribute](CONTRIBUTING.md) · [Roadmap](docs/ROADMAP.md)
+[Windows setup](#run-on-windows) · [Local API](#local-api) · [Model card](docs/MODEL_CARD.md) · [Contribute](CONTRIBUTING.md) · [Roadmap](docs/ROADMAP.md)
 
 </div>
 
@@ -45,6 +45,18 @@ python -m backend.launch
 ~~~
 
 Use continuous English prose of 32 words or more. The limits are 50,000 characters, 2 MiB per upload and 40 PDF pages. Scanned PDFs need OCR first. Use **Ctrl+Enter** to run a check and **Esc** to leave the expanded editor.
+
+## Local API
+
+With Folio running, open [the health endpoint](http://127.0.0.1:8765/api/v1/health) to check the local service. To analyze a UTF-8 text file from PowerShell, run this in the folder containing `passage.txt`.
+
+```powershell
+$body = @{ text = Get-Content -Raw -Encoding UTF8 passage.txt } | ConvertTo-Json
+$result = Invoke-RestMethod -Uri 'http://127.0.0.1:8765/api/v1/analyze' -Method Post -ContentType 'application/json; charset=utf-8' -Body $body
+$result | Select-Object status, ai_likelihood, warnings
+```
+
+Check `status` before displaying a score. For `analyzed`, multiply `ai_likelihood` by 100 to show a percentage. For `abstained`, show the warnings and leave the score blank. Treating a missing value as zero would make an unsupported passage look like a confident result.
 
 ## What the score means
 
